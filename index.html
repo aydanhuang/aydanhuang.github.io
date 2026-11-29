@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aydan Yuenan Huang — research on understanding other agents, cooperation, and the evaluation of self-improving AI.">
+  <title>Aydan Yuenan Huang</title>
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="layout">
+    <aside class="sidebar" aria-label="Profile and navigation">
+      <a href="index.html" aria-label="Aydan Yuenan Huang, home"><img class="portrait" src="assets/profile.jpg" width="150" height="150" alt="Aydan holding a husky in a snowy forest"></a>
+      <h1 class="name"><a href="index.html">Aydan Yuenan Huang</a></h1>
+      <nav class="social-links" aria-label="Contact and profiles">
+        <a href="mailto:aydanh@andrew.cmu.edu" aria-label="Email Aydan" title="Email: aydanh@andrew.cmu.edu"><img src="assets/icon-mail.svg" width="16" height="16" alt=""></a>
+        <a href="https://github.com/Kira265" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener noreferrer"><img src="assets/icon-github.svg" width="16" height="16" alt=""></a>
+        <a href="https://x.com/aydan_huang265" aria-label="Twitter / X" title="Twitter / X" target="_blank" rel="noopener noreferrer"><img src="assets/icon-x.svg" width="16" height="16" alt=""></a>
+        <a href="https://scholar.google.com/citations?user=euuRCKYAAAAJ&amp;hl=en" aria-label="Google Scholar" title="Google Scholar" target="_blank" rel="noopener noreferrer"><img src="assets/icon-scholar.svg" width="16" height="16" alt=""></a>
+      </nav>
+      <nav class="navigation" aria-label="Main navigation">
+        <a href="blog/index.html">Blog</a>
+        <a href="fun/index.html">Fun</a>
+      </nav>
+    </aside>
+    <main id="main">
+      <section class="intro" aria-labelledby="hello">
+        <h2 id="hello">Hi!</h2>
+        <p>I’m a research assistant at CMU’s Language Technologies Institute, working with <a href="https://dpfried.github.io/">Daniel Fried</a>.</p>
+        <p>My goal is to build <strong>AI agents that people can understand and trust</strong>. I’m interested in how agents understand others, cooperate with their partners, and improve while staying aligned with human objectives. Drawing on cognitive science and computer science, my research centers on three questions:</p>
+        <ul>
+          <li><strong>Understanding other agents:</strong> How can agents infer others’ goals, beliefs, and patterns of behavior from limited observations? Can physical simulation and executable programs help us build models of human and AI behavior that people can inspect and correct?</li>
+          <li><strong>Cooperation:</strong> What makes an agent a good collaborator? How do agents form and honor joint commitments, coordinate their actions, and respond when a partner needs help? How can we evaluate these processes when successful outcomes alone may hide how a team worked together?</li>
+          <li><strong>Evaluation and self-improvement:</strong> How can we tell whether an agent is improving its work or learning to exploit its evaluator? As agents become more capable and improve themselves, how should evaluation evolve to keep their progress connected to what people actually value?</li>
+        </ul>
+        <p>I graduated from Johns Hopkins University with a double major in computer science and neuroscience, and a minor in mathematics. I am also fortunate to be mentored by <a href="https://www.tshu.io/">Tianmin Shu</a> and <a href="https://faculty.washington.edu/maxkw/">Max Kleiman-Weiner</a>.</p>
+      </section>
+      <section class="research" aria-labelledby="research">
+        <h2 id="research">Research</h2>
+        <div class="research-list">
+          <article class="paper" id="social-physics">
+            <a class="paper-figure-link" href="assets/social-physics-figure.png" aria-label="View the social perception paper's simulator figure"><img class="paper-image" src="assets/social-physics-figure.png" alt="Figure from the social perception paper showing two agents' planners coupled through a physics engine"></a>
+            <div>
+              <h3>People Integrate Physical Simulation in Social Perception: A Computational Model</h3>
+              <p class="authors">Lance Ying*, <strong>Aydan Yuenan Huang*</strong>, Aviv Netanyahu*, Andrei Barbu, Boris Katz, Joshua B. Tenenbaum, Tianmin Shu</p>
+              <p class="venue">PNAS, 2026 · In press</p>
+              <p class="description">We combine physical simulation with planning-based inference to explain how people interpret others' goals and social relationships.</p>
+              <div class="paper-links"><a href="https://arxiv.org/abs/2603.27410">Paper</a></div>
+            </div>
+          </article>
+          <article class="paper" id="belief">
+            <a class="paper-figure-link" href="assets/belief-figures-2-3.svg" aria-label="View Figures 2 and 3 from the 3D-Belief paper"><img class="paper-image" src="assets/belief-figures-2-3.svg" alt="Figures 2 and 3 from 3D-Belief, stacked vertically: belief updating above the 3D scene diffusion model architecture"></a>
+            <div>
+              <h3>3D-Belief: Embodied Belief Inference via Generative 3D World Modeling</h3>
+              <p class="authors">Yifan Yin, Zehao Wen, Suyu Ye, Jieneng Chen, Zehan Zheng, Nanru Dai, Haojun Shi, <strong>Aydan Yuenan Huang</strong>, Zheyuan Zhang, Alan Yuille, Jianwen Xie, Ayush Tewari, Tianmin Shu</p>
+              <p class="venue">CoRL 2026</p>
+              <p class="description">A generative 3D world model that represents an agent's beliefs about unseen space and updates them as new observations arrive.</p>
+              <div class="paper-links"><a href="https://arxiv.org/abs/2605.11367">Paper</a><a href="https://3d-belief.github.io/">Site</a></div>
+            </div>
+          </article>
+          <article class="paper" id="minds-as-code">
+            <a class="paper-figure-link" href="assets/minds-as-code-comparison.png" aria-label="View the Modeling Others' Minds as Code comparison figure"><img class="paper-image" src="assets/minds-as-code-comparison.png" alt="Comparison of behavior cloning, inverse planning, and ROTE from Modeling Others' Minds as Code"></a>
+            <div>
+              <h3>Modeling Others' Minds as Code</h3>
+              <p class="authors">Kunal Jha, <strong>Aydan Yuenan Huang</strong>, Eric Ye, Natasha Jaques, Max Kleiman-Weiner</p>
+              <p class="venue">ICLR 2026</p>
+              <p class="venue award">Best Paper Award, NeurIPS 2025 LAW Workshop</p>
+              <p class="description">Language models propose programs that explain an agent's behavior, probabilistic inference selects among them, and executing these programs predicts what the agent will do next.</p>
+              <div class="paper-links"><a href="https://arxiv.org/abs/2510.01272">Paper</a></div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+  <dialog class="figure-dialog" aria-label="Paper figure">
+    <button type="button" autofocus>Close</button>
+    <div class="figure-content"></div>
+  </dialog>
+  <script>
+    const figureDialog = document.querySelector('.figure-dialog');
+    const figureContent = figureDialog.querySelector('.figure-content');
+    document.querySelectorAll('.paper-figure-link').forEach(link => {
+      link.addEventListener('click', event => {
+        event.preventDefault();
+        const image = new Image();
+        image.src = link.href;
+        image.alt = link.querySelector('img').alt;
+        figureContent.replaceChildren(image);
+        figureDialog.showModal();
+      });
+    });
+    figureDialog.querySelector('button').addEventListener('click', () => figureDialog.close());
+    figureDialog.addEventListener('close', () => figureContent.replaceChildren());
+  </script>
+</body>
+</html>
