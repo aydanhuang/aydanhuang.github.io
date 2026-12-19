@@ -67,7 +67,7 @@ strong { font-weight: 600; }
 .empty-page .coming-soon { color: var(--muted); margin-top: 24px; }
 .blog-entry { margin-top: 26px; }
 .blog-entry h3 { line-height: 1.4; }
-.blog-entry .coming-soon { margin-top: 8px; }
+.blog-entry .blog-summary { margin-top: 8px; max-width: 100%; color: var(--muted); text-wrap: pretty; }
 .post-layout { max-width: 850px; margin: 65px auto 90px; padding: 0 28px; }
 .post-header { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-bottom: 100px; }
 .post-name { color: var(--ink); font-family: "Libre Franklin", Inter, sans-serif; font-size: 1.25rem; font-weight: 700; letter-spacing: -.035em; }
